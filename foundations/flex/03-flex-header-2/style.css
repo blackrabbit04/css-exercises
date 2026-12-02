@@ -46,3 +46,51 @@ a {
 ul {
   list-style-type: none;
 }
+
+
+/* solution */
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-flow: row nowrap;
+  padding: 8px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.links {
+  display: flex;
+}
+
+.notification-profile {
+  display: flex;
+  flex-shrink: 0;
+}
+
+.notifications {
+  display: flex;
+  align-items: center;
+  margin: 10px;
+  padding: 4px 32px;
+}
+
+.logo-link {
+  display: flex;
+  flex-direction: row;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  padding: 0px 8px;
+}
+
+.profile-image {
+  display: flex;
+  flex-shrink: 0;
+}
